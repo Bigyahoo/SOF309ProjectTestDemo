@@ -18,6 +18,7 @@ class ProductUITest extends BaseSeleniumTest {
         loginPage.open(BASE_URL);
         loginPage.login("admin", "Admin@123");
         productsPage = new ProductsPage(driver);
+        assertTrue(productsPage.getWelcomeText().contains("Xin chao, admin"));
         assertTrue(driver.getCurrentUrl().contains("/products"));
     }
 
