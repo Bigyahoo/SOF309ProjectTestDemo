@@ -18,7 +18,7 @@ public class AppServer {
         String classesDir = new File("target/classes").getAbsolutePath();
 
         Tomcat tomcat = new Tomcat();
-        tomcat.setPort(8080);
+        tomcat.setPort(6060);
         tomcat.getConnector();
 
         StandardContext ctx = (StandardContext) tomcat.addWebapp("", webappDir);
@@ -29,7 +29,7 @@ public class AppServer {
 
         tomcat.start();
         System.out.println("====================================================");
-        System.out.println("Mini Shop Servlet-JSP dang chay tai: http://localhost:8080");
+        System.out.println("Mini Shop Servlet-JSP dang chay tai: http://localhost:6060");
         System.out.println("Tai khoan mau: admin / Admin@123 | sinhvien / Sv@12345");
         System.out.println("====================================================");
         tomcat.getServer().await();
